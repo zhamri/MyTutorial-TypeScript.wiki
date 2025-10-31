@@ -1,0 +1,4 @@
+## Update npm
+```
+npm install -g npm@11.4.0
+```
