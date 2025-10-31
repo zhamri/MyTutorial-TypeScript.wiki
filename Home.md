@@ -25,4 +25,6 @@
 1. https://www.typescriptlang.org/
 1. https://www.typescriptlang.org/play/
 1. https://www.typescriptlang.org/cheatsheets/
+1. https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html
+1. https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html
 
