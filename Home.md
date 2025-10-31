@@ -19,6 +19,13 @@
 | **OOP Features**    | Prototype-based.                          | Supports modern OOP: classes, interfaces, generics, access modifiers (`public`, `private`, `protected`). |
 | **Learning Curve**  | Easier for beginners.                     | Requires understanding of types and compiler configuration.                                              |
 
+## Advantages and Disadvantages
+| Aspect         | Pros (Advantages)                                                                   | Cons (Disadvantages)                                                                |
+| -------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| **TypeScript** | - Detects errors early<br>- Improves code readability<br>- Great for large projects | - Requires compilation<br>- Steeper learning curve<br>- More setup steps            |
+| **JavaScript** | - Easy to start<br>- No setup needed<br>- Runs directly in browsers                 | - No type checking<br>- More runtime errors<br>- Harder to maintain in big projects |
+
+
 ## References:
 1. https://en.wikipedia.org/wiki/TypeScript
 1. https://en.wikipedia.org/wiki/JavaScript
