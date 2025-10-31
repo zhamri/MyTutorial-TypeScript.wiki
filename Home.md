@@ -23,6 +23,7 @@
 1. https://en.wikipedia.org/wiki/TypeScript
 1. https://en.wikipedia.org/wiki/JavaScript
 1. https://www.typescriptlang.org/
+1. https://www.typescriptlang.org/docs/
 1. https://www.typescriptlang.org/play/
 1. https://www.typescriptlang.org/cheatsheets/
 1. https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html
