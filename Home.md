@@ -18,3 +18,9 @@
 | **Error Detection** | Errors appear during runtime.             | Errors are detected during development (compile time).                                                   |
 | **OOP Features**    | Prototype-based.                          | Supports modern OOP: classes, interfaces, generics, access modifiers (`public`, `private`, `protected`). |
 | **Learning Curve**  | Easier for beginners.                     | Requires understanding of types and compiler configuration.                                              |
+
+## References:
+1. https://en.wikipedia.org/wiki/TypeScript
+1. https://en.wikipedia.org/wiki/JavaScript
+1. https://www.typescriptlang.org/
+1. https://www.typescriptlang.org/play/
